@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form - Saraswati Gyan Mandir</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffffff;
+            padding: 15px 40px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav h2 {
+            color: #ffcc00;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+        }
+        header h1 {
+            color: #ffcc00;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 18px;
+            color: #555;
+        }
+        .form-container {
+            padding: 40px 20px;
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .form-container h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        form label {
+            font-weight: bold;
+        }
+        form input, form select, form textarea {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        form button {
+            padding: 12px;
+            background: #ffcc00;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        form button:hover {
+            background: #e6b800;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        @media(max-width: 768px) {
+            header h1 {
+                font-size: 35px;
+            }
+            .form-container {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Saraswati Gyan Mandir</h2>
+        <ul>
+            <li><a href="homepage.html">Home</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Admission Form</h1>
+        <p>Fill out the form below to apply for admission.</p>
+    </header>
+
+    <!-- Admission Form -->
+    <div class="form-container">
+        <h2>Student Admission Form</h2>
+        <form>
+            <label for="student-name">Student Name</label>
+            <input type="text" id="student-name" name="student-name" required>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="class">Class Applying For</label>
+            <select id="class" name="class" required>
+                <option value="">Select Class</option>
+                <option value="LKG">LKG</option>
+                <option value="UKG">UKG</option>
+                <option value="1">Class 1</option>
+                <option value="2">Class 2</option>
+                <option value="3">Class 3</option>
+                <!-- Add other classes as needed -->
+            </select>
+
+            <label for="father-name">Father's Name</label>
+            <input type="text" id="father-name" name="father-name" required>
+
+            <label for="mother-name">Mother's Name</label>
+            <input type="text" id="mother-name" name="mother-name" required>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+            <label for="phone">Contact Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="previous-school">Previous School</label>
+            <input type="text" id="previous-school" name="previous-school">
+
+            <label for="previous-class">Previous Class</label>
+            <input type="text" id="previous-class" name="previous-class">
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>📍 Saraswati Gyan Mandir, Rewa (M.P.)</p>
+        <p>📞 Contact: 6262604059, 9425361954</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

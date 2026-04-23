@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Saraswati Gyan Mandir</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffffff;
+            padding: 15px 40px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav h2 {
+            color: #ffcc00;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+        }
+        header h1 {
+            color: #ffcc00;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 18px;
+            color: #555;
+        }
+        .content {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .content h2 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .contact-info {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .contact-info p {
+            font-size: 16px;
+            color: #666;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        form label {
+            font-weight: bold;
+        }
+        form input, form textarea {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        form button {
+            padding: 12px;
+            background: #ffcc00;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        form button:hover {
+            background: #e6b800;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        @media(max-width: 768px) {
+            header h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Saraswati Gyan Mandir</h2>
+        <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Contact Us</h1>
+        <p>We are here to assist you. Reach out to us anytime!</p>
+    </header>
+
+    <!-- Content -->
+    <div class="content">
+        <h2>Contact Information</h2>
+        <div class="contact-info">
+            <p><strong>Address:</strong> Saraswati Gyan Mandir, Rewa, Madhya Pradesh, India</p>
+            <p><strong>Phone:</strong> 6262604059, 9425361954</p>
+            <p><strong>Email:</strong> info@saraswatigyanmandir.com</p>
+        </div>
+
+        <h2>Send Us a Message</h2>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>
